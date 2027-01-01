@@ -6,6 +6,7 @@
   <a href="#更新日志"><img src="assets/badge-version.svg" alt="VERSION 3.2.9"></a>
   <a href="LICENSE"><img src="assets/badge-license.svg" alt="LICENSE GPL-3.0-ONLY"></a>
   <a href="https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/GSUPL-CNKI.user.js"><img src="assets/badge-install.svg" alt="INSTALL USER.JS"></a>
+  <a href="https://scriptcat.org/zh-CN/script-show-page/9969"><img src="assets/badge-cat.svg" alt="SCRIPTCAT INSTALL"></a>
   <a href="https://github.com/zhikanyeye"><img src="assets/badge-author.svg" alt="AUTHOR zhikanyeye"></a>
 </p>
 
@@ -16,7 +17,7 @@
   <a href="#常见问题"><img src="assets/nav-faq.png" width="142" alt="常见问题"></a>
 </p>
 
-<p align="center"><a href="https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/GSUPL-CNKI.user.js"><strong>直接安装 3.2.9</strong></a>　·　<a href="#功能一览">功能一览</a>　·　<a href="#学校入口和全文权限">使用边界</a>　·　<a href="#更新日志">更新日志</a>　·　<a href="https://github.com/zhikanyeye/GSUPL-CNKI/issues">反馈问题</a></p>
+<p align="center"><a href="https://scriptcat.org/zh-CN/script-show-page/9969">脚本猫</a>　·　<a href="https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/GSUPL-CNKI.user.js"><strong>直接安装 3.2.9</strong></a>　·　<a href="#功能一览">功能一览</a>　·　<a href="#学校入口和全文权限">使用边界</a>　·　<a href="#更新日志">更新日志</a>　·　<a href="https://github.com/zhikanyeye/GSUPL-CNKI/issues">反馈问题</a></p>
 
 > **学校登录只代表入口可用。** 使用程序下载或批量下载前，请分别确认学校和数据库允许相应操作。遇到付费、验证码、额度或访问限制时请停止。请尊重论文作者、出版单位和中国知网的权益。
 
@@ -37,11 +38,14 @@
 
 | 安装入口 | 说明 |
 | :--- | :--- |
+| [**脚本猫安装**](https://scriptcat.org/scripts/code/9969/%E7%94%98%E6%B3%95%E5%A4%A7%E7%9F%A5%E7%BD%91%E5%8A%A9%E6%89%8B.user.js) · [详情页](https://scriptcat.org/zh-CN/script-show-page/9969) | 在脚本猫查看版本、权限和更新记录。 |
 | [**直接安装 v3.2.9**](https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/GSUPL-CNKI.user.js) | 固定版本，点击后在管理器中核对脚本名称、作者和权限。 |
 | [GitHub 最新源码直链](https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/main/GSUPL-CNKI.user.js) | 跟随主分支，内容可能随提交变化。 |
 | [查看源码](GSUPL-CNKI.user.js) · [校验文件](SHA256SUMS.txt) | 手动安装时将完整源码粘贴到管理器的新建脚本中，按 `Ctrl + S` 保存。 |
 
 刷新知网检索结果页，点击右下角 **批量下载**，看到 **甘法大知网助手 3.2.9** 即可开始整理题录。打开面板不会自动下载全文。
+
+校验清单对应本仓库中的原始文件。脚本猫 3.2.9 的安装文件少了末尾一个换行，逐行内容相同，文件哈希不同。
 
 > **学校适配范围**<br>
 > 本项目仅提供甘肃政法大学的默认配置。**其他高校的远程访问认证接口，请在本校授权范围内自行探索、适配和测试。** 暂不提供外校接口或兼容性保证。
