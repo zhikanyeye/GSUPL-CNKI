@@ -13,7 +13,7 @@
 <p align="center">
   <a href="#安装脚本"><img src="assets/nav-install.png" width="142" alt="安装脚本"></a>
   <a href="GUIDE.md"><img src="assets/nav-guide.png" width="142" alt="图文教程"></a>
-  <a href="assets/tutorial.mp4"><img src="assets/nav-video.png" width="142" alt="观看 70 秒演示"></a>
+  <a href="https://img.flexxi.me/file/mq2N0Z60.mp4"><img src="assets/nav-video.png" width="142" alt="观看 70 秒演示"></a>
   <a href="#常见问题"><img src="assets/nav-faq.png" width="142" alt="常见问题"></a>
 </p>
 
@@ -54,15 +54,17 @@
 
 ## 视频教程
 
-[![点击查看 70 秒演示，从勾选文献到修改脚注和导出 RIS](assets/poster.png)](assets/tutorial.mp4)
+[![点击播放 70 秒演示，从勾选文献到修改脚注和导出 RIS](assets/poster.png)](https://img.flexxi.me/file/mq2N0Z60.mp4)
 
-**[观看或下载 MP4](https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/assets/tutorial.mp4)**　·　[分步图文教程](GUIDE.md)　·　[中文字幕](assets/tutorial.vtt)
+**[▶ 在线播放 · 70 秒](https://img.flexxi.me/file/mq2N0Z60.mp4)**　·　[GitHub 备用 MP4](https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/assets/tutorial.mp4)　·　[分步图文教程](GUIDE.md)　·　[中文字幕](assets/tutorial.vtt)
+
+点击时间可从对应步骤开始观看。
 
 | 时间 | 操作 | 时间 | 操作 |
 | :--- | :--- | :--- | :--- |
-| 00:00 | 打开面板 | 00:36 | 修改并复制脚注 |
-| 00:09 | 勾选文献 | 00:44 | 导出题录 |
-| 00:19 | 生成引文 | 00:54 | 查看全文入口 |
+| [00:00](https://img.flexxi.me/file/mq2N0Z60.mp4#t=0) | 打开面板 | [00:36](https://img.flexxi.me/file/mq2N0Z60.mp4#t=36.49) | 修改并复制脚注 |
+| [00:09](https://img.flexxi.me/file/mq2N0Z60.mp4#t=8.59) | 勾选文献 | [00:44](https://img.flexxi.me/file/mq2N0Z60.mp4#t=43.79) | 导出题录 |
+| [00:19](https://img.flexxi.me/file/mq2N0Z60.mp4#t=19.33) | 生成引文 | [00:54](https://img.flexxi.me/file/mq2N0Z60.mp4#t=53.89) | 查看全文入口 |
 
 演示在独立 Edge 窗口运行 3.2.9 脚本。题录、页面和站点响应均为模拟数据，未登录学校或下载真实全文。脚本猫扩展与真实学校环境的联合验证尚未完成。
 
@@ -189,4 +191,4 @@
 
 ---
 
-<p align="center"><a href="https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/GSUPL-CNKI.user.js">直接安装</a>　·　<a href="GUIDE.md">图文教程</a>　·　<a href="#视频教程">演示视频</a>　·　<a href="#常见问题">常见问题</a>　·　<a href="https://github.com/zhikanyeye/GSUPL-CNKI/issues">提交反馈</a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/GSUPL-CNKI.user.js">直接安装</a>　·　<a href="GUIDE.md">图文教程</a>　·　<a href="https://img.flexxi.me/file/mq2N0Z60.mp4">演示视频</a>　·　<a href="#常见问题">常见问题</a>　·　<a href="https://github.com/zhikanyeye/GSUPL-CNKI/issues">提交反馈</a></p>

@@ -1,6 +1,6 @@
 # 从检索结果到参考文献
 
-[返回项目说明](README.md)　·　[查看演示视频](assets/tutorial.mp4)　·　[字幕文件](assets/tutorial.vtt)
+[返回项目说明](README.md)　·　[▶ 在线播放 · 70 秒](https://img.flexxi.me/file/mq2N0Z60.mp4)　·　[GitHub 备用 MP4](https://raw.githubusercontent.com/zhikanyeye/GSUPL-CNKI/v3.2.9/assets/tutorial.mp4)　·　[字幕文件](assets/tutorial.vtt)
 
 这份教程用两篇虚构论文演示怎样生成脚注、导出 RIS 文件。画面来自在独立 Edge 窗口运行的 3.2.9 脚本，检索页、论文页和站点响应均为模拟数据。演示未登录学校，也未请求论文全文。
 
